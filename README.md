@@ -1,13 +1,14 @@
+<img src="assets/forest-cover.webp" width="100%" alt="ALICE and an orange cat playing with a ball of yarn in a sunlit forest.">
+
 ### Hi there 👋 I'm Chris Chun 😸
 
-<div align= "center">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:edcc72,100:d59f05&height=180&text=Chris%20Chun&animation=&fontColor=ffffff&fontSize=70" />
-    </div>
-    <div style="text-align: left;"> 
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> Hi. I'm Chris Chun. </h2>  
-    <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;"> Research Area</li><li> Robot Control System</li><li> Humanoid Bipedal Walking</li><li> Reinforcement Learning </div> 
-    </div>
-    <div style="text-align: left;">
+**Research Area**
+
+- Robot Control System
+- Humanoid Bipedal Walking
+- Reinforcement Learning
+
+<div style="text-align: left;">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tech Stacks </h2> <br> 
     <div style="margin: ; text-align: left;" "text-align: left;"> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=C&logoColor=white">
           <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=C%2B%2B&logoColor=white">
