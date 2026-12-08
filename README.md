@@ -8,15 +8,42 @@
 - Humanoid Bipedal Walking
 - Reinforcement Learning
 
-<div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tech Stacks </h2> <br> 
-    <div style="margin: ; text-align: left;" "text-align: left;"> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=C&logoColor=white">
-          <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=C%2B%2B&logoColor=white">
-          <img src="https://img.shields.io/badge/Github-181717?style=flat&logo=Github&logoColor=white">
-          <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=Linux&logoColor=white">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=Python&logoColor=white">
-          <br/></div>
-    </div>
+## 🛠️ Tech Stack
+
+<p>
+  <strong>Robotics &amp; simulation</strong><br>
+  <img src="assets/badges/ros2.svg" height="40" alt="ROS 2">
+  <img src="assets/badges/nav2.svg" height="40" alt="Nav2">
+  <img src="assets/badges/mujoco.svg" height="40" alt="MuJoCo">
+  <img src="assets/badges/isaac-sim.svg" height="40" alt="Isaac Sim">
+  <img src="assets/badges/unity.svg" height="40" alt="Unity">
+</p>
+
+<p>
+  <strong>Vision &amp; inference</strong><br>
+  <img src="assets/badges/opencv.svg" height="40" alt="OpenCV">
+  <img src="assets/badges/yolo.svg" height="40" alt="YOLO">
+  <img src="assets/badges/pytorch.svg" height="40" alt="PyTorch">
+  <img src="assets/badges/tensorrt.svg" height="40" alt="TensorRT">
+</p>
+
+<p>
+  <strong>Languages &amp; web</strong><br>
+  <img src="assets/badges/cpp.svg" height="40" alt="C++">
+  <img src="assets/badges/c.svg" height="40" alt="C">
+  <img src="assets/badges/python.svg" height="40" alt="Python">
+  <img src="assets/badges/javascript.svg" height="40" alt="JavaScript">
+  <img src="assets/badges/fastapi.svg" height="40" alt="FastAPI">
+</p>
+
+<p>
+  <strong>Build &amp; platform</strong><br>
+  <img src="assets/badges/linux.svg" height="40" alt="Linux">
+  <img src="assets/badges/docker.svg" height="40" alt="Docker">
+  <img src="assets/badges/cmake.svg" height="40" alt="CMake">
+  <img src="assets/badges/github.svg" height="40" alt="GitHub">
+  <img src="assets/badges/github-actions.svg" height="40" alt="GitHub Actions">
+</p>
 
 ## 📊 GitHub Stats
 
@@ -25,9 +52,9 @@
   <img src="https://raw.githubusercontent.com/arirang2067/arirang2067/refs/heads/feature/profile-stats-assets/github-stats.svg" width="100%" alt="Chris Chun’s total GitHub contributions since joining, current and longest streaks, active days and a chart of the last 52 weeks.">
 </picture>
 
-<div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> <br> 
-    <div style="text-align: left;"> <a href=https://www.instagram.com/chris_chun_yh> <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=Instagram&logoColor=white&link=https://www.instagram.com/chris_chun_yh"> </a>
-         <a href=mailto:arirang2067@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=Gmail&logoColor=white&link=mailto:arirang2067@gmail.com"> </a>
-          </div>  <br> 
-    <div style="text-align: left;">  </div> 
+## ✉️ Contact Me
+
+<p>
+  <a href="https://www.instagram.com/chris_chun_yh"><img src="assets/badges/instagram.svg" height="40" alt="Instagram"></a>
+  <a href="mailto:arirang2067@gmail.com"><img src="assets/badges/gmail.svg" height="40" alt="Gmail"></a>
+</p>
