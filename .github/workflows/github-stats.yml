@@ -29,12 +29,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Render the public contribution calendar
-        shell: bash
-        run: |
-          curl --fail --silent --show-error --location --retry 3 --max-time 30 \
-            -H 'Accept-Language: en' https://github.com/users/arirang2067/contributions \
-            | python3 scripts/github_stats.py cards
+      - name: Render all-time GitHub activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/github_stats.py cards
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: github-stats
