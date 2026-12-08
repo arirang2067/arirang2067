@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="$width" height="$height" viewBox="0 0 $width $height" role="img" aria-labelledby="title description">
+  <title id="title">GitHub Stats · Chris Chun</title>
+  <desc id="description">From $joined through $today, $total total contributions across $active active days. Current streak, $current $current_unit. Longest streak, $longest $longest_unit. The chart shows weekly contributions over the latest 52 weeks.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#252A27"/><stop offset="1" stop-color="#19201C"/>
+    </linearGradient>
+    <linearGradient id="brand" gradientUnits="userSpaceOnUse" x2="322" y2="0">
+      <stop stop-color="#F4C353"/><stop offset=".5" stop-color="#C5C239"/><stop offset="1" stop-color="#95C11E"/>
+    </linearGradient>
+    <pattern id="grid" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".8" fill="#859682"/>
+    </pattern>
+    <path id="dial" d="M51 158a62 62 0 1 1 98 0" pathLength="100"/>
+    <style>
+      text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #F3F4F1; }
+      .mono { font-family: "IBM Plex Mono", Consolas, "Liberation Mono", monospace; }
+      .heading { font-size: 13px; font-weight: 700; letter-spacing: 1px; }
+      .small { font-size: 12px; fill: #BDC7BC; }
+      .label { font-size: 15px; fill: #D5DCD1; }
+      .value { font-size: 35px; font-weight: 650; letter-spacing: -1px; }
+      .unit { font-size: 15px; font-weight: 400; letter-spacing: 0; fill: #BFCCBB; }
+      .panel { fill: url(#surface); stroke: #455047; }
+    </style>
+  </defs>
+
+  <rect class="panel" x=".5" y=".5" width="403" height="255" rx="15"/>
+  <!-- A side view of two leg linkages in mid-stride. -->
+  <g transform="translate(258 9) scale(.85)" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6 13h146v106H6z" fill="url(#grid)" opacity=".3"/>
+    <g fill="none" stroke="#68796A" stroke-width=".8">
+      <path d="M10 109h134M76 11v103" stroke-dasharray="3 5"/>
+      <path d="M8 24v-9h9m122 90v9h-9"/>
+      <path d="M29 66a55 55 0 0 0 80 19" stroke-dasharray="2 3"/>
+    </g>
+    <g fill="#242D26" stroke="#8C9C88" stroke-width="1.6">
+      <path d="m71 29 8 6-29 29-8-3zM43 64l8-1 17 30-6 4z"/>
+      <path d="m62 94 8-3 6 6 12 1 2 5H61z"/>
+      <circle cx="47" cy="63" r="5"/>
+    </g>
+    <path d="m63 21 9-7 17 5 1 11-10 9-16-6z" fill="#374336" stroke="#BCC7B7" stroke-width="1.8"/>
+    <g fill="#2C372B" stroke-width="2">
+      <path d="m77 25 9 2 21 28-4 9-9-3-20-27z" stroke="#F4C353"/>
+      <path d="m97 59 9 2-19 39-8 1-1-6z" stroke="#B7C339"/>
+      <path d="m80 96 9 1 6 7 21 2 4 5H77l-2-5z" stroke="#95C11E"/>
+    </g>
+    <g fill="none" stroke="#8F9F88" stroke-width="1">
+      <path d="m83 35 13 17m3 16L87 91m1 12 7 4"/>
+    </g>
+    <g fill="#252A27" stroke-width="1.8">
+      <circle cx="80" cy="29" r="8" stroke="#F4C353"/>
+      <circle cx="101" cy="60" r="7" stroke="#D6C347"/>
+      <circle cx="84" cy="98" r="5" stroke="#95C11E"/>
+    </g>
+    <g fill="#E0C44A">
+      <circle cx="80" cy="29" r="2.1"/><circle cx="101" cy="60" r="1.8"/>
+    </g>
+  </g>
+
+  <g transform="translate(24 36)">
+    <path d="M0 -5h15" stroke="#F4C353" stroke-width="3"/>
+    <text x="24" class="mono heading" style="fill:#F4C353">TOTAL CONTRIBUTIONS</text>
+    <text x="-2" y="63" font-size="$total_size" font-weight="700" letter-spacing="-3">$total</text>
+    <text y="89" class="label">Since $joined</text>
+  </g>
+  <g transform="translate(24 151)">
+    <path d="M0 -12h356" stroke="#465046"/>
+    <text y="12" font-size="15" font-weight="600">Weekly contributions</text>
+    <text x="356" y="12" text-anchor="end" class="mono small">52 WEEKS</text>
+    <g transform="translate(0 25)">
+      <path d="M0 0h322 M0 22.5h322" fill="none" stroke="#475248" stroke-dasharray="2 5"/>
+      <path d="M0 45h322" stroke="#607060"/>
+      <g fill="url(#brand)">
+        $bars
+      </g>
+      <text x="356" y="4" text-anchor="end" class="mono small">$scale_max</text>
+      <text x="356" y="45" text-anchor="end" class="mono small">0</text>
+      <text y="67" class="mono small">$chart_start</text>
+      <text x="322" y="67" text-anchor="end" class="mono small">$today</text>
+    </g>
+  </g>
+
+  <g transform="translate($streak_position)">
+    <rect class="panel" x=".5" y=".5" width="403" height="255" rx="15"/>
+    <path d="M24 31h15" stroke="#95C11E" stroke-width="3"/>
+    <text x="48" y="36" class="mono heading" style="fill:#B8D673">ACTIVITY STREAKS</text>
+    <text x="380" y="36" text-anchor="end" class="mono small">ALL TIME</text>
+    <g fill="none" stroke-linecap="round">
+      <use href="#dial" stroke="#4E5C4F" stroke-width="5"/>
+      <use href="#dial" stroke="#95C11E" stroke-width="5" stroke-dasharray="$gauge_percent 100" stroke-linecap="butt"/>
+      <path d="M62 151a49 49 0 1 1 76 0" stroke="#627160" stroke-width="2" stroke-dasharray=".8 5"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="100" y="133" font-size="$current_size" font-weight="700" letter-spacing="-2">$current</text>
+      <text x="100" y="154" class="unit">$current_unit</text>
+      <text x="100" y="187" class="label">Current streak</text>
+    </g>
+    <g transform="translate(204 73)">
+      <text class="label">Longest streak</text>
+      <text y="35" class="value">$longest<tspan dx="5" class="unit">$longest_unit</tspan></text>
+      <path d="M0 52h176" stroke="#465046"/>
+      <text y="77" class="label">Active days</text>
+      <text y="112" class="value">$active</text>
+    </g>
+    <path d="M24 209h356" stroke="#465046"/>
+    <text x="24" y="236" class="mono small">$joined</text>
+    <text x="380" y="236" text-anchor="end" class="mono small">$today</text>
+  </g>
+</svg>
