@@ -1,0 +1,73 @@
+name: GitHub Stats
+
+on:
+  pull_request:
+    paths:
+      - README.md
+      - scripts/github_stats.*
+      - .github/workflows/github-stats.yml
+  push:
+    branches: [main]
+    paths:
+      - scripts/github_stats.*
+      - .github/workflows/github-stats.yml
+  schedule:
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-stats-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Render the public contribution calendar
+        shell: bash
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --max-time 30 \
+            -H 'Accept-Language: en' https://github.com/users/arirang2067/contributions \
+            | python3 scripts/github_stats.py cards
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: github-stats
+          path: cards/*.svg
+          if-no-files-found: error
+          retention-days: 3
+
+  publish:
+    needs: render
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: github-stats
+          path: ${{ runner.temp }}/github-stats
+      - name: Update profile cards
+        run: |
+          branch=feature/profile-stats-assets
+          remote_ref=$(git ls-remote --heads origin "refs/heads/$branch")
+          if [ -n "$remote_ref" ]; then
+            git fetch --depth=1 origin "refs/heads/$branch"
+            git switch -c "$branch" FETCH_HEAD
+          else
+            git switch --orphan "$branch"
+          fi
+          cp "$RUNNER_TEMP/github-stats/"*.svg .
+          git add -- github-stats.svg github-stats-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '[improve] 프로필 기여 통계 갱신'
+          git push origin "HEAD:refs/heads/$branch"
