@@ -51,14 +51,18 @@
   <img src="assets/badges/fastapi.svg" height="40" alt="FastAPI">
 </p>
 
+<details>
+<summary><strong>Build &amp; platform</strong></summary>
+
 <p>
-  <strong>Build &amp; platform</strong><br>
   <img src="assets/badges/linux.svg" height="40" alt="Linux">
   <img src="assets/badges/docker.svg" height="40" alt="Docker">
   <img src="assets/badges/cmake.svg" height="40" alt="CMake">
   <img src="assets/badges/github.svg" height="40" alt="GitHub">
   <img src="assets/badges/github-actions.svg" height="40" alt="GitHub Actions">
 </p>
+
+</details>
 
 ## 📊 GitHub Stats
 
