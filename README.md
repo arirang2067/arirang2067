@@ -63,7 +63,7 @@
 ## 📊 GitHub Stats
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arirang2067/arirang2067/refs/heads/feature/profile-stats-assets/github-stats-mobile.svg">
+  <source media="(max-width: 1024px)" srcset="https://raw.githubusercontent.com/arirang2067/arirang2067/refs/heads/feature/profile-stats-assets/github-stats-mobile.svg">
   <img src="https://raw.githubusercontent.com/arirang2067/arirang2067/refs/heads/feature/profile-stats-assets/github-stats.svg" width="100%" alt="Chris Chun’s total GitHub contributions since joining, current and longest streaks, active days and a chart of the last 52 weeks.">
 </picture>
 
