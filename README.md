@@ -2,11 +2,26 @@
 
 # Hi there 👋 I'm Chris Chun 😸
 
-**Research Area**
+## 🔬 Research Interests
 
-- Robot Control System
-- Humanoid Bipedal Walking
-- Reinforcement Learning
+<p>
+  <strong>Motion &amp; control</strong><br>
+  <img src="assets/badges/research/humanoid-bipedal-walking.svg" height="40" alt="Humanoid Bipedal Walking">
+  <img src="assets/badges/research/robotic-manipulation.svg" height="40" alt="Robotic Manipulation">
+  <img src="assets/badges/research/robot-control-systems.svg" height="40" alt="Robot Control Systems">
+</p>
+
+<p>
+  <strong>Learning &amp; decision-making</strong><br>
+  <img src="assets/badges/research/reinforcement-learning.svg" height="40" alt="Reinforcement Learning">
+  <img src="assets/badges/research/behavior-trees.svg" height="40" alt="Behavior Trees">
+</p>
+
+<p>
+  <strong>Systems &amp; interaction</strong><br>
+  <img src="assets/badges/research/systems-integration.svg" height="40" alt="Systems Integration">
+  <img src="assets/badges/research/human-robot-interaction.svg" height="40" alt="Human-Robot Interaction">
+</p>
 
 ## 🛠️ Tech Stack
 

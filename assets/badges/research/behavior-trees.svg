@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40" role="img" aria-label="Behavior Trees">
+  <title>Behavior Trees</title>
+  <style>
+    .surface { fill: #F6F8F4; stroke: #CED7CB; }
+    .well { fill: #E7EDE5; }
+    .label { fill: #28312A; font: 600 14px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }
+    .mark { color: #855F19; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #252A27; stroke: #485348; }
+      .well { fill: #343D35; }
+      .label { fill: #F3F4F1; }
+      .mark { color: #F4C353; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="159" height="39" rx="10"/>
+  <rect class="well" x="6" y="6" width="28" height="28" rx="6.5"/>
+  <g class="mark" transform="translate(8 8)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="9" y="2.5" width="6" height="4.5" rx="1"/>
+    <path d="M12 7v9m-8 0v-5h16v5"/>
+    <rect x="1.5" y="16" width="5" height="5" rx="1"/>
+    <rect x="9.5" y="16" width="5" height="5" rx="1"/>
+    <rect x="17.5" y="16" width="5" height="5" rx="1"/>
+  </g>
+  <text class="label" x="43" y="25">Behavior Trees</text>
+</svg>
