@@ -1,12 +1,27 @@
 <img src="assets/forest-cover.webp" width="100%" alt="ALICE and an orange cat playing with a ball of yarn in a sunlit forest.">
 
-### Hi there 👋 I'm Chris Chun 😸
+# Hi there 👋 I'm Chris Chun 😸
 
-**Research Area**
+## 🔬 Research Interests
 
-- Robot Control System
-- Humanoid Bipedal Walking
-- Reinforcement Learning
+<p>
+  <strong>Motion &amp; control</strong><br>
+  <img src="assets/badges/research/humanoid-bipedal-walking.svg" height="40" alt="Humanoid Bipedal Walking">
+  <img src="assets/badges/research/robotic-manipulation.svg" height="40" alt="Robotic Manipulation">
+  <img src="assets/badges/research/robot-control-systems.svg" height="40" alt="Robot Control Systems">
+</p>
+
+<p>
+  <strong>Learning &amp; decision-making</strong><br>
+  <img src="assets/badges/research/reinforcement-learning.svg" height="40" alt="Reinforcement Learning">
+  <img src="assets/badges/research/behavior-trees.svg" height="40" alt="Behavior Trees">
+</p>
+
+<p>
+  <strong>Systems &amp; interaction</strong><br>
+  <img src="assets/badges/research/systems-integration.svg" height="40" alt="Systems Integration">
+  <img src="assets/badges/research/human-robot-interaction.svg" height="40" alt="Human-Robot Interaction">
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -36,8 +51,10 @@
   <img src="assets/badges/fastapi.svg" height="40" alt="FastAPI">
 </p>
 
+<details>
+<summary><strong>Build &amp; platform</strong></summary>
+
 <p>
-  <strong>Build &amp; platform</strong><br>
   <img src="assets/badges/linux.svg" height="40" alt="Linux">
   <img src="assets/badges/docker.svg" height="40" alt="Docker">
   <img src="assets/badges/cmake.svg" height="40" alt="CMake">
@@ -45,10 +62,12 @@
   <img src="assets/badges/github-actions.svg" height="40" alt="GitHub Actions">
 </p>
 
+</details>
+
 ## 📊 GitHub Stats
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arirang2067/arirang2067/refs/heads/feature/profile-stats-assets/github-stats-mobile.svg">
+  <source media="(max-width: 1024px)" srcset="https://raw.githubusercontent.com/arirang2067/arirang2067/refs/heads/feature/profile-stats-assets/github-stats-mobile.svg">
   <img src="https://raw.githubusercontent.com/arirang2067/arirang2067/refs/heads/feature/profile-stats-assets/github-stats.svg" width="100%" alt="Chris Chun’s total GitHub contributions since joining, current and longest streaks, active days and a chart of the last 52 weeks.">
 </picture>
 

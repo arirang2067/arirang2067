@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="223" height="40" viewBox="0 0 223 40" role="img" aria-label="Reinforcement Learning">
+  <title>Reinforcement Learning</title>
+  <style>
+    .surface { fill: #F6F8F4; stroke: #CED7CB; }
+    .well { fill: #E7EDE5; }
+    .label { fill: #28312A; font: 600 14px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }
+    .mark { color: #855F19; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #252A27; stroke: #485348; }
+      .well { fill: #343D35; }
+      .label { fill: #F3F4F1; }
+      .mark { color: #F4C353; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="222" height="39" rx="10"/>
+  <rect class="well" x="6" y="6" width="28" height="28" rx="6.5"/>
+  <g class="mark" transform="translate(8 8)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 9.5a8.8 8.8 0 0 1 15-4l2 2m0-4v4h-4"/>
+    <path d="M20.5 14.5a8.8 8.8 0 0 1-15 4l-2-2m0 4v-4h4"/>
+    <path d="m12 8 1.3 2.6 2.9.4-2.1 2 .5 2.9-2.6-1.4L9.4 16l.5-2.9-2.1-2 2.9-.4z" fill="currentColor" stroke="none"/>
+  </g>
+  <text class="label" x="43" y="25">Reinforcement Learning</text>
+</svg>

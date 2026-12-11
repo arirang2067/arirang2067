@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="40" viewBox="0 0 196 40" role="img" aria-label="Systems Integration">
+  <title>Systems Integration</title>
+  <style>
+    .surface { fill: #F6F8F4; stroke: #CED7CB; }
+    .well { fill: #E7EDE5; }
+    .label { fill: #28312A; font: 600 14px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }
+    .mark { color: #107568; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #252A27; stroke: #485348; }
+      .well { fill: #343D35; }
+      .label { fill: #F3F4F1; }
+      .mark { color: #78D4C3; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="195" height="39" rx="10"/>
+  <rect class="well" x="6" y="6" width="28" height="28" rx="6.5"/>
+  <g class="mark" transform="translate(8 8)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="7" width="6" height="10" rx="1.5"/>
+    <rect x="16" y="7" width="6" height="10" rx="1.5"/>
+    <path d="M8 10h8m-8 4h8M5 4v3m0 10v3M19 4v3m0 10v3"/>
+  </g>
+  <text class="label" x="43" y="25">Systems Integration</text>
+</svg>
