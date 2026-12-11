@@ -1,6 +1,6 @@
 <img src="assets/forest-cover.webp" width="100%" alt="ALICE and an orange cat playing with a ball of yarn in a sunlit forest.">
 
-### Hi there 👋 I'm Chris Chun 😸
+# Hi there 👋 I'm Chris Chun 😸
 
 **Research Area**
 
