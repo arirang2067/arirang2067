@@ -51,18 +51,14 @@
   <img src="assets/badges/fastapi.svg" height="40" alt="FastAPI">
 </p>
 
-<details>
-<summary><strong>Build &amp; platform</strong></summary>
-
 <p>
+  <strong>Build &amp; platform</strong><br>
   <img src="assets/badges/linux.svg" height="40" alt="Linux">
   <img src="assets/badges/docker.svg" height="40" alt="Docker">
   <img src="assets/badges/cmake.svg" height="40" alt="CMake">
   <img src="assets/badges/github.svg" height="40" alt="GitHub">
   <img src="assets/badges/github-actions.svg" height="40" alt="GitHub Actions">
 </p>
-
-</details>
 
 ## 📊 GitHub Stats
 
@@ -74,6 +70,7 @@
 ## ✉️ Contact Me
 
 <p>
-  <a href="https://www.instagram.com/chris_chun_yh"><img src="assets/badges/instagram.svg" height="40" alt="Instagram"></a>
-  <a href="mailto:arirang2067@gmail.com"><img src="assets/badges/gmail.svg" height="40" alt="Gmail"></a>
+  <a href="mailto:chrischun@arobot4all.com"><img src="assets/badges/work-email.svg" height="40" alt="Work email, chrischun@arobot4all.com"></a>
+  <a href="mailto:arirang2067@gmail.com"><img src="assets/badges/gmail.svg" height="40" alt="Personal email, arirang2067@gmail.com"></a>
+  <a href="https://www.instagram.com/chris_chun_yh"><img src="assets/badges/instagram.svg" height="40" alt="Instagram, @chris_chun_yh"></a>
 </p>

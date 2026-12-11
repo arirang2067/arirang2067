@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="117" height="40" viewBox="0 0 117 40" role="img" aria-label="Gmail">
-  <title>Gmail</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="40" viewBox="0 0 246 40" role="img" aria-label="Personal email, arirang2067@gmail.com">
+  <title>Personal email, arirang2067@gmail.com</title>
   <style>
     .surface { fill: #F6F8F4; stroke: #CED7CB; }
     .well { fill: #E7EDE5; }
@@ -14,9 +14,9 @@
     .mark { fill: #B2372B; }
     @media (prefers-color-scheme: dark) { .mark { fill: #F3A599; } }
   </style>
-  <rect class="surface" x=".5" y=".5" width="116" height="39" rx="10"/>
+  <rect class="surface" x=".5" y=".5" width="245" height="39" rx="10"/>
   <rect class="well" x="6" y="6" width="28" height="28" rx="6.5"/>
   <g class="mark" transform="translate(10.5 10.5) scale(.791667)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></g>
-  <text class="label" x="43" y="25">Gmail</text>
-  <path class="arrow" d="M94 24l8-8m-7 0h7v7" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="label" x="43" y="25">arirang2067@gmail.com</text>
+  <path class="arrow" d="M223 24l8-8m-7 0h7v7" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
