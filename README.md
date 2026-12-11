@@ -70,6 +70,7 @@
 ## ✉️ Contact Me
 
 <p>
+  <a href="mailto:chrischun@arobot4all.com"><img src="assets/badges/work-email.svg" height="40" alt="Work email, chrischun@arobot4all.com"></a>
   <a href="https://www.instagram.com/chris_chun_yh"><img src="assets/badges/instagram.svg" height="40" alt="Instagram"></a>
   <a href="mailto:arirang2067@gmail.com"><img src="assets/badges/gmail.svg" height="40" alt="Gmail"></a>
 </p>
