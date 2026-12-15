@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="404" height="524" viewBox="0 0 404 524" role="img" aria-labelledby="title description">
   <title id="title">GitHub Stats · Chris Chun</title>
-  <desc id="description">From 20 Feb 2018 through 14 Dec 2026, 12,573 total contributions across 779 active days. Current streak, 8 days. Longest streak, 34 days. The chart shows weekly contributions over the latest 52 weeks.</desc>
+  <desc id="description">From 20 Feb 2018 through 16 Dec 2026, 12,606 total contributions across 780 active days. Current streak, 9 days. Longest streak, 34 days. The chart shows weekly contributions over the latest 52 weeks.</desc>
   <defs>
     <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#252A27"/><stop offset="1" stop-color="#19201C"/>
@@ -60,7 +60,7 @@
   <g transform="translate(24 36)">
     <path d="M0 -5h15" stroke="#F4C353" stroke-width="3"/>
     <text x="24" class="mono heading" style="fill:#F4C353">TOTAL CONTRIBUTIONS</text>
-    <text x="-2" y="63" font-size="61" font-weight="700" letter-spacing="-3">12,573</text>
+    <text x="-2" y="63" font-size="61" font-weight="700" letter-spacing="-3">12,606</text>
     <text y="89" class="label">Since 20 Feb 2018</text>
   </g>
   <g transform="translate(24 151)">
@@ -71,63 +71,63 @@
       <path d="M0 0h322 M0 22.5h322" fill="none" stroke="#475248" stroke-dasharray="2 5"/>
       <path d="M0 45h322" stroke="#607060"/>
       <g fill="url(#brand)">
-        <rect x="0.74" y="44.10" width="4.71" height="0.90" rx=".8"><title>2025-12-16 – 2025-12-22 · 16</title></rect>
-        <rect x="6.94" y="43.32" width="4.71" height="1.68" rx=".8"><title>2025-12-23 – 2025-12-29 · 30</title></rect>
-        <rect x="13.13" y="44.89" width="4.71" height="0.11" rx=".8"><title>2025-12-30 – 2026-01-05 · 2</title></rect>
-        <rect x="19.32" y="44.55" width="4.71" height="0.45" rx=".8"><title>2026-01-06 – 2026-01-12 · 8</title></rect>
-        <rect x="25.51" y="42.59" width="4.71" height="2.41" rx=".8"><title>2026-01-13 – 2026-01-19 · 43</title></rect>
-        <rect x="31.70" y="38.72" width="4.71" height="6.28" rx=".8"><title>2026-01-20 – 2026-01-26 · 112</title></rect>
-        <rect x="37.90" y="38.10" width="4.71" height="6.90" rx=".8"><title>2026-01-27 – 2026-02-02 · 123</title></rect>
-        <rect x="44.09" y="38.55" width="4.71" height="6.45" rx=".8"><title>2026-02-03 – 2026-02-09 · 115</title></rect>
-        <rect x="50.28" y="43.60" width="4.71" height="1.40" rx=".8"><title>2026-02-10 – 2026-02-16 · 25</title></rect>
-        <rect x="56.47" y="42.59" width="4.71" height="2.41" rx=".8"><title>2026-02-17 – 2026-02-23 · 43</title></rect>
-        <rect x="62.67" y="41.75" width="4.71" height="3.25" rx=".8"><title>2026-02-24 – 2026-03-02 · 58</title></rect>
-        <rect x="68.86" y="43.71" width="4.71" height="1.29" rx=".8"><title>2026-03-03 – 2026-03-09 · 23</title></rect>
-        <rect x="75.05" y="42.31" width="4.71" height="2.69" rx=".8"><title>2026-03-10 – 2026-03-16 · 48</title></rect>
-        <rect x="81.24" y="41.47" width="4.71" height="3.53" rx=".8"><title>2026-03-17 – 2026-03-23 · 63</title></rect>
-        <rect x="87.44" y="44.44" width="4.71" height="0.56" rx=".8"><title>2026-03-24 – 2026-03-30 · 10</title></rect>
-        <rect x="93.63" y="43.32" width="4.71" height="1.68" rx=".8"><title>2026-03-31 – 2026-04-06 · 30</title></rect>
-        <rect x="99.82" y="40.90" width="4.71" height="4.10" rx=".8"><title>2026-04-07 – 2026-04-13 · 73</title></rect>
-        <rect x="106.01" y="41.80" width="4.71" height="3.20" rx=".8"><title>2026-04-14 – 2026-04-20 · 57</title></rect>
-        <rect x="112.20" y="42.14" width="4.71" height="2.86" rx=".8"><title>2026-04-21 – 2026-04-27 · 51</title></rect>
-        <rect x="118.40" y="42.25" width="4.71" height="2.75" rx=".8"><title>2026-04-28 – 2026-05-04 · 49</title></rect>
-        <rect x="124.59" y="38.44" width="4.71" height="6.56" rx=".8"><title>2026-05-05 – 2026-05-11 · 117</title></rect>
-        <rect x="130.78" y="27.27" width="4.71" height="17.73" rx=".8"><title>2026-05-12 – 2026-05-18 · 316</title></rect>
-        <rect x="136.97" y="35.29" width="4.71" height="9.71" rx=".8"><title>2026-05-19 – 2026-05-25 · 173</title></rect>
-        <rect x="143.17" y="35.52" width="4.71" height="9.48" rx=".8"><title>2026-05-26 – 2026-06-01 · 169</title></rect>
-        <rect x="149.36" y="36.58" width="4.71" height="8.42" rx=".8"><title>2026-06-02 – 2026-06-08 · 150</title></rect>
-        <rect x="155.55" y="28.62" width="4.71" height="16.38" rx=".8"><title>2026-06-09 – 2026-06-15 · 292</title></rect>
-        <rect x="161.74" y="31.25" width="4.71" height="13.75" rx=".8"><title>2026-06-16 – 2026-06-22 · 245</title></rect>
-        <rect x="167.94" y="24.13" width="4.71" height="20.87" rx=".8"><title>2026-06-23 – 2026-06-29 · 372</title></rect>
-        <rect x="174.13" y="29.18" width="4.71" height="15.82" rx=".8"><title>2026-06-30 – 2026-07-06 · 282</title></rect>
-        <rect x="180.32" y="42.08" width="4.71" height="2.92" rx=".8"><title>2026-07-07 – 2026-07-13 · 52</title></rect>
-        <rect x="186.51" y="43.26" width="4.71" height="1.74" rx=".8"><title>2026-07-14 – 2026-07-20 · 31</title></rect>
-        <rect x="192.70" y="43.93" width="4.71" height="1.07" rx=".8"><title>2026-07-21 – 2026-07-27 · 19</title></rect>
-        <rect x="198.90" y="44.33" width="4.71" height="0.67" rx=".8"><title>2026-07-28 – 2026-08-03 · 12</title></rect>
-        <rect x="205.09" y="43.77" width="4.71" height="1.23" rx=".8"><title>2026-08-04 – 2026-08-10 · 22</title></rect>
-        <rect x="211.28" y="42.59" width="4.71" height="2.41" rx=".8"><title>2026-08-11 – 2026-08-17 · 43</title></rect>
-        <rect x="217.47" y="43.65" width="4.71" height="1.35" rx=".8"><title>2026-08-18 – 2026-08-24 · 24</title></rect>
-        <rect x="223.67" y="44.61" width="4.71" height="0.39" rx=".8"><title>2026-08-25 – 2026-08-31 · 7</title></rect>
-        <rect x="229.86" y="43.43" width="4.71" height="1.57" rx=".8"><title>2026-09-01 – 2026-09-07 · 28</title></rect>
-        <rect x="236.05" y="40.51" width="4.71" height="4.49" rx=".8"><title>2026-09-08 – 2026-09-14 · 80</title></rect>
-        <rect x="242.24" y="41.41" width="4.71" height="3.59" rx=".8"><title>2026-09-15 – 2026-09-21 · 64</title></rect>
-        <rect x="248.44" y="42.64" width="4.71" height="2.36" rx=".8"><title>2026-09-22 – 2026-09-28 · 42</title></rect>
-        <rect x="254.63" y="38.72" width="4.71" height="6.28" rx=".8"><title>2026-09-29 – 2026-10-05 · 112</title></rect>
-        <rect x="260.82" y="37.99" width="4.71" height="7.01" rx=".8"><title>2026-10-06 – 2026-10-12 · 125</title></rect>
-        <rect x="267.01" y="21.71" width="4.71" height="23.29" rx=".8"><title>2026-10-13 – 2026-10-19 · 415</title></rect>
-        <rect x="273.20" y="24.52" width="4.71" height="20.48" rx=".8"><title>2026-10-20 – 2026-10-26 · 365</title></rect>
-        <rect x="279.40" y="0.00" width="4.71" height="45.00" rx=".8"><title>2026-10-27 – 2026-11-02 · 802</title></rect>
-        <rect x="285.59" y="13.24" width="4.71" height="31.76" rx=".8"><title>2026-11-03 – 2026-11-09 · 566</title></rect>
-        <rect x="291.78" y="20.76" width="4.71" height="24.24" rx=".8"><title>2026-11-10 – 2026-11-16 · 432</title></rect>
-        <rect x="297.97" y="6.23" width="4.71" height="38.77" rx=".8"><title>2026-11-17 – 2026-11-23 · 691</title></rect>
-        <rect x="304.17" y="14.25" width="4.71" height="30.75" rx=".8"><title>2026-11-24 – 2026-11-30 · 548</title></rect>
-        <rect x="310.36" y="31.42" width="4.71" height="13.58" rx=".8"><title>2026-12-01 – 2026-12-07 · 242</title></rect>
-        <rect x="316.55" y="17.39" width="4.71" height="27.61" rx=".8"><title>2026-12-08 – 2026-12-14 · 492</title></rect>
+        <rect x="0.74" y="43.23" width="4.71" height="1.77" rx=".8"><title>2025-12-18 – 2025-12-24 · 34</title></rect>
+        <rect x="6.94" y="45.00" width="4.71" height="0.00" rx=".8"><title>2025-12-25 – 2025-12-31 · 0</title></rect>
+        <rect x="13.13" y="44.79" width="4.71" height="0.21" rx=".8"><title>2026-01-01 – 2026-01-07 · 4</title></rect>
+        <rect x="19.32" y="44.27" width="4.71" height="0.73" rx=".8"><title>2026-01-08 – 2026-01-14 · 14</title></rect>
+        <rect x="25.51" y="40.47" width="4.71" height="4.53" rx=".8"><title>2026-01-15 – 2026-01-21 · 87</title></rect>
+        <rect x="31.70" y="40.62" width="4.71" height="4.38" rx=".8"><title>2026-01-22 – 2026-01-28 · 84</title></rect>
+        <rect x="37.90" y="37.14" width="4.71" height="7.86" rx=".8"><title>2026-01-29 – 2026-02-04 · 151</title></rect>
+        <rect x="44.09" y="41.72" width="4.71" height="3.28" rx=".8"><title>2026-02-05 – 2026-02-11 · 63</title></rect>
+        <rect x="50.28" y="43.70" width="4.71" height="1.30" rx=".8"><title>2026-02-12 – 2026-02-18 · 25</title></rect>
+        <rect x="56.47" y="40.89" width="4.71" height="4.11" rx=".8"><title>2026-02-19 – 2026-02-25 · 79</title></rect>
+        <rect x="62.67" y="43.44" width="4.71" height="1.56" rx=".8"><title>2026-02-26 – 2026-03-04 · 30</title></rect>
+        <rect x="68.86" y="44.11" width="4.71" height="0.89" rx=".8"><title>2026-03-05 – 2026-03-11 · 17</title></rect>
+        <rect x="75.05" y="39.95" width="4.71" height="5.05" rx=".8"><title>2026-03-12 – 2026-03-18 · 97</title></rect>
+        <rect x="81.24" y="44.17" width="4.71" height="0.83" rx=".8"><title>2026-03-19 – 2026-03-25 · 16</title></rect>
+        <rect x="87.44" y="44.27" width="4.71" height="0.73" rx=".8"><title>2026-03-26 – 2026-04-01 · 14</title></rect>
+        <rect x="93.63" y="43.23" width="4.71" height="1.77" rx=".8"><title>2026-04-02 – 2026-04-08 · 34</title></rect>
+        <rect x="99.82" y="41.51" width="4.71" height="3.49" rx=".8"><title>2026-04-09 – 2026-04-15 · 67</title></rect>
+        <rect x="106.01" y="41.82" width="4.71" height="3.18" rx=".8"><title>2026-04-16 – 2026-04-22 · 61</title></rect>
+        <rect x="112.20" y="42.71" width="4.71" height="2.29" rx=".8"><title>2026-04-23 – 2026-04-29 · 44</title></rect>
+        <rect x="118.40" y="41.93" width="4.71" height="3.07" rx=".8"><title>2026-04-30 – 2026-05-06 · 59</title></rect>
+        <rect x="124.59" y="31.93" width="4.71" height="13.07" rx=".8"><title>2026-05-07 – 2026-05-13 · 251</title></rect>
+        <rect x="130.78" y="32.19" width="4.71" height="12.81" rx=".8"><title>2026-05-14 – 2026-05-20 · 246</title></rect>
+        <rect x="136.97" y="38.59" width="4.71" height="6.41" rx=".8"><title>2026-05-21 – 2026-05-27 · 123</title></rect>
+        <rect x="143.17" y="35.73" width="4.71" height="9.27" rx=".8"><title>2026-05-28 – 2026-06-03 · 178</title></rect>
+        <rect x="149.36" y="34.53" width="4.71" height="10.47" rx=".8"><title>2026-06-04 – 2026-06-10 · 201</title></rect>
+        <rect x="155.55" y="32.81" width="4.71" height="12.19" rx=".8"><title>2026-06-11 – 2026-06-17 · 234</title></rect>
+        <rect x="161.74" y="31.41" width="4.71" height="13.59" rx=".8"><title>2026-06-18 – 2026-06-24 · 261</title></rect>
+        <rect x="167.94" y="22.86" width="4.71" height="22.14" rx=".8"><title>2026-06-25 – 2026-07-01 · 425</title></rect>
+        <rect x="174.13" y="35.42" width="4.71" height="9.58" rx=".8"><title>2026-07-02 – 2026-07-08 · 184</title></rect>
+        <rect x="180.32" y="41.41" width="4.71" height="3.59" rx=".8"><title>2026-07-09 – 2026-07-15 · 69</title></rect>
+        <rect x="186.51" y="43.70" width="4.71" height="1.30" rx=".8"><title>2026-07-16 – 2026-07-22 · 25</title></rect>
+        <rect x="192.70" y="44.48" width="4.71" height="0.52" rx=".8"><title>2026-07-23 – 2026-07-29 · 10</title></rect>
+        <rect x="198.90" y="43.91" width="4.71" height="1.09" rx=".8"><title>2026-07-30 – 2026-08-05 · 21</title></rect>
+        <rect x="205.09" y="42.81" width="4.71" height="2.19" rx=".8"><title>2026-08-06 – 2026-08-12 · 42</title></rect>
+        <rect x="211.28" y="43.96" width="4.71" height="1.04" rx=".8"><title>2026-08-13 – 2026-08-19 · 20</title></rect>
+        <rect x="217.47" y="43.80" width="4.71" height="1.20" rx=".8"><title>2026-08-20 – 2026-08-26 · 23</title></rect>
+        <rect x="223.67" y="44.43" width="4.71" height="0.57" rx=".8"><title>2026-08-27 – 2026-09-02 · 11</title></rect>
+        <rect x="229.86" y="43.39" width="4.71" height="1.61" rx=".8"><title>2026-09-03 – 2026-09-09 · 31</title></rect>
+        <rect x="236.05" y="40.05" width="4.71" height="4.95" rx=".8"><title>2026-09-10 – 2026-09-16 · 95</title></rect>
+        <rect x="242.24" y="42.19" width="4.71" height="2.81" rx=".8"><title>2026-09-17 – 2026-09-23 · 54</title></rect>
+        <rect x="248.44" y="40.73" width="4.71" height="4.27" rx=".8"><title>2026-09-24 – 2026-09-30 · 82</title></rect>
+        <rect x="254.63" y="40.62" width="4.71" height="4.38" rx=".8"><title>2026-10-01 – 2026-10-07 · 84</title></rect>
+        <rect x="260.82" y="38.59" width="4.71" height="6.41" rx=".8"><title>2026-10-08 – 2026-10-14 · 123</title></rect>
+        <rect x="267.01" y="17.14" width="4.71" height="27.86" rx=".8"><title>2026-10-15 – 2026-10-21 · 535</title></rect>
+        <rect x="273.20" y="26.20" width="4.71" height="18.80" rx=".8"><title>2026-10-22 – 2026-10-28 · 361</title></rect>
+        <rect x="279.40" y="0.00" width="4.71" height="45.00" rx=".8"><title>2026-10-29 – 2026-11-04 · 864</title></rect>
+        <rect x="285.59" y="14.74" width="4.71" height="30.26" rx=".8"><title>2026-11-05 – 2026-11-11 · 581</title></rect>
+        <rect x="291.78" y="23.07" width="4.71" height="21.93" rx=".8"><title>2026-11-12 – 2026-11-18 · 421</title></rect>
+        <rect x="297.97" y="11.93" width="4.71" height="33.07" rx=".8"><title>2026-11-19 – 2026-11-25 · 635</title></rect>
+        <rect x="304.17" y="14.84" width="4.71" height="30.16" rx=".8"><title>2026-11-26 – 2026-12-02 · 579</title></rect>
+        <rect x="310.36" y="34.11" width="4.71" height="10.89" rx=".8"><title>2026-12-03 – 2026-12-09 · 209</title></rect>
+        <rect x="316.55" y="25.62" width="4.71" height="19.38" rx=".8"><title>2026-12-10 – 2026-12-16 · 372</title></rect>
       </g>
-      <text x="356" y="4" text-anchor="end" class="mono small">802</text>
+      <text x="356" y="4" text-anchor="end" class="mono small">864</text>
       <text x="356" y="45" text-anchor="end" class="mono small">0</text>
-      <text y="67" class="mono small">16 Dec 2025</text>
-      <text x="322" y="67" text-anchor="end" class="mono small">14 Dec 2026</text>
+      <text y="67" class="mono small">18 Dec 2025</text>
+      <text x="322" y="67" text-anchor="end" class="mono small">16 Dec 2026</text>
     </g>
   </g>
 
@@ -138,11 +138,11 @@
     <text x="380" y="36" text-anchor="end" class="mono small">ALL TIME</text>
     <g fill="none" stroke-linecap="round">
       <use href="#dial" stroke="#4E5C4F" stroke-width="5"/>
-      <use href="#dial" stroke="#95C11E" stroke-width="5" stroke-dasharray="23.53 100" stroke-linecap="butt"/>
+      <use href="#dial" stroke="#95C11E" stroke-width="5" stroke-dasharray="26.47 100" stroke-linecap="butt"/>
       <path d="M62 151a49 49 0 1 1 76 0" stroke="#627160" stroke-width="2" stroke-dasharray=".8 5"/>
     </g>
     <g text-anchor="middle">
-      <text x="100" y="133" font-size="48" font-weight="700" letter-spacing="-2">8</text>
+      <text x="100" y="133" font-size="48" font-weight="700" letter-spacing="-2">9</text>
       <text x="100" y="154" class="unit">days</text>
       <text x="100" y="187" class="label">Current streak</text>
     </g>
@@ -151,10 +151,10 @@
       <text y="35" class="value">34<tspan dx="5" class="unit">days</tspan></text>
       <path d="M0 52h176" stroke="#465046"/>
       <text y="77" class="label">Active days</text>
-      <text y="112" class="value">779</text>
+      <text y="112" class="value">780</text>
     </g>
     <path d="M24 209h356" stroke="#465046"/>
     <text x="24" y="236" class="mono small">20 Feb 2018</text>
-    <text x="380" y="236" text-anchor="end" class="mono small">14 Dec 2026</text>
+    <text x="380" y="236" text-anchor="end" class="mono small">16 Dec 2026</text>
   </g>
 </svg>
